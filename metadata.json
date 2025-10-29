@@ -1,0 +1,5 @@
+{
+  "name": "Garden Journal",
+  "description": "A web-based application designed to encourage daily journaling by integrating the creative and rewarding process of tending to a virtual garden. As users write in their journal, their garden will flourish, providing a visual representation of their consistency and dedication.",
+  "requestFramePermissions": []
+}
